@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Thai44 Landing Page V1.1: responsive Thai word grouping -->
 <meta name="theme-color" content="#142b40">
 <meta name="description" content="กลอนดอกสร้อย พยัญชนะไทย ๔๔ ตัว ประพันธ์โดย สุวัณนา ทัดเทียม หนังสืออิเล็กทรอนิกส์เพื่อการศึกษาและสาธารณะ กำหนดเผยแพร่ ๒๙ มกราคม ๒๕๗๐">
 <title>กลอนดอกสร้อย พยัญชนะไทย ๔๔ ตัว | สุวัณนา ทัดเทียม</title>
@@ -27,14 +28,16 @@ header .page { min-height: 78px; display: flex; align-items: center; gap: 12px; 
 .copy { min-width: 0; }
 .kind { color: #74602f; font-size: 15px; font-weight: 700; margin: 0 0 7px; }
 h1 { margin: 0; font-size: clamp(29px, 4vw, 48px); line-height: 1.43; font-weight: 700; letter-spacing: -0.025em; }
-h1 span { display: block; }
+h1 > span { display: block; }
+.title-unit, .keep { white-space: nowrap; }
+.title-unit { display: inline-block; }
 .author { margin: 14px 0 30px; font-size: clamp(18px, 2vw, 22px); color: #425463; }
 .release { border-top: 1px solid var(--gold); border-bottom: 1px solid var(--line); padding: 18px 0 19px; margin-bottom: 30px; }
 .release-label { margin: 0 0 2px; color: #74602f; font-size: 14px; font-weight: 700; }
 .date { display: block; margin: 0 0 4px; font-size: clamp(20px, 2.5vw, 28px); font-weight: 700; line-height: 1.6; }
 .status { font-size: 15px; color: var(--muted); margin: 0; }
 h2 { margin: 0 0 9px; font-size: 20px; line-height: 1.6; }
-.summary { font-size: 16px; line-height: 1.95; margin: 0 0 12px; overflow-wrap: break-word; }
+.summary { font-size: 16px; line-height: 1.95; margin: 0 0 12px; overflow-wrap: normal; word-break: normal; }
 .summary:last-child { margin-bottom: 0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; padding: 19px 0 30px; }
 footer p { margin: 0; }
@@ -43,7 +46,8 @@ footer p { margin: 0; }
   header .page { min-height: 65px; font-size: 13px; }
   .hero { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-block: 28px 36px; }
   .cover { max-width: min(60vw, 255px); margin: 0 auto; }
-  h1 { font-size: clamp(27px, 6.6vw, 36px); line-height: 1.5; }
+  h1 { font-size: clamp(24px, 6.7vw, 33px); line-height: 1.43; }
+  .title-unit { display: block; }
   .author { margin: 11px 0 20px; }
   .release { margin-bottom: 23px; }
   .summary { font-size: 16px; }
@@ -64,20 +68,20 @@ footer p { margin: 0; }
   </figure>
   <article class="copy">
     <p class="kind">หนังสืออิเล็กทรอนิกส์</p>
-    <h1><span>กลอนดอกสร้อย</span><span>พยัญชนะไทย ๔๔ ตัว</span></h1>
-    <p class="author">ประพันธ์โดย สุวัณนา ทัดเทียม</p>
+    <h1><span>กลอนดอกสร้อย</span><span>พยัญชนะไทย <span class="title-unit">๔๔ ตัว</span></span></h1>
+    <p class="author">ประพันธ์โดย <span class="keep">สุวัณนา ทัดเทียม</span></p>
     <section class="release" aria-label="กำหนดการเผยแพร่">
       <p class="release-label">กำหนดเผยแพร่ครั้งแรก</p>
-      <time class="date" datetime="2027-01-29">๒๙ มกราคม พ.ศ. ๒๕๗๐</time>
+      <time class="date" datetime="2027-01-29"><span class="keep">๒๙ มกราคม</span> <span class="keep">พ.ศ. ๒๕๗๐</span></time>
       <p class="status">ขณะนี้ยังไม่เปิดให้อ่านหนังสือฉบับเต็ม</p>
     </section>
     <section aria-labelledby="about">
       <h2 id="about">เรื่องย่อ</h2>
-      <p class="summary">หนังสืออิเล็กทรอนิกส์เล่มนี้รวบรวมบทประพันธ์ประเภทกลอนดอกสร้อย จำนวน ๔๔ บท โดยนำพยัญชนะไทยตั้งแต่ ก ไก่ ถึง ฮ นกฮูก มาร้อยเรียงเป็นคำประพันธ์พร้อมภาพประกอบ สอดแทรกความรู้เกี่ยวกับภาษาไทย การใช้คำ การผันวรรณยุกต์ ธรรมชาติ วิถีชีวิต และวัฒนธรรมไทย</p>
-      <p class="summary">มุ่งส่งเสริมทักษะการอ่านและการเขียน สร้างความเพลิดเพลินในการเรียนรู้ ตลอดจนปลูกฝังความรัก ความภาคภูมิใจ และการเห็นคุณค่าของภาษาไทย โดยเผยแพร่เพื่อประโยชน์ทางการศึกษาและสาธารณะโดยไม่มีราคาจำหน่าย</p>
+      <p class="summary"><span class="keep">หนังสืออิเล็กทรอนิกส์</span>เล่มนี้รวบรวม<span class="keep">บทประพันธ์</span>ประเภท<span class="keep">กลอนดอกสร้อย</span> จำนวน <span class="keep">๔๔ บท</span> โดยนำ<span class="keep">พยัญชนะไทย</span>ตั้งแต่ <span class="keep">ก ไก่</span> ถึง <span class="keep">ฮ นกฮูก</span> มาร้อยเรียงเป็น<span class="keep">คำประพันธ์</span>พร้อม<span class="keep">ภาพประกอบ</span> <span class="keep">สอดแทรก</span><span class="keep">ความรู้</span>เกี่ยวกับ<span class="keep">ภาษาไทย</span> <span class="keep">การใช้คำ</span> <span class="keep">การผันวรรณยุกต์</span> <span class="keep">ธรรมชาติ</span> <span class="keep">วิถีชีวิต</span> และ<span class="keep">วัฒนธรรมไทย</span></p>
+      <p class="summary">มุ่งส่งเสริม<span class="keep">ทักษะ</span><span class="keep">การอ่าน</span>และ<span class="keep">การเขียน</span> สร้าง<span class="keep">ความเพลิดเพลิน</span>ใน<span class="keep">การเรียนรู้</span> <span class="keep">ตลอดจน</span><span class="keep">ปลูกฝัง</span><span class="keep">ความรัก</span> <span class="keep">ความภาคภูมิใจ</span> และ<span class="keep">การเห็นคุณค่า</span>ของ<span class="keep">ภาษาไทย</span> โดยเผยแพร่เพื่อ<span class="keep">ประโยชน์</span>ทาง<span class="keep">การศึกษา</span>และ<span class="keep">สาธารณะ</span>โดย<span class="keep">ไม่มีราคาจำหน่าย</span></p>
     </section>
   </article>
 </main>
-<footer><div class="page"><p>จัดทำโดย สุวัณนา ทัดเทียม</p></div></footer>
+<footer><div class="page"><p>จัดทำโดย <span class="keep">สุวัณนา ทัดเทียม</span></p></div></footer>
 </body>
 </html>
